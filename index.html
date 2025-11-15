@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    .slider {
+      width: 300px;
+      height: 200px;
+      overflow: hidden;
+      margin: 50px auto;
+      border-radius: 10px;
+    }
+    .slides {
+      width: 1200px;
+      display: flex;
+      animation: slide 8s infinite;
+    }
+    .slides img {
+      width: 300px;
+    }
+    @keyframes slide {
+      0%, 20% { transform: translateX(0); }
+      25%, 45% { transform: translateX(-300px); }
+      50%, 70% { transform: translateX(-600px); }
+      75%, 100% { transform: translateX(-900px); }
+    }
+  </style>
+</head>
+<body>
+  <div class="slider">
+    <div class="slides">
+      <img src="https://picsum.photos/id/10/300/200">
+      <img src="https://picsum.photos/id/20/300/200">
+      <img src="https://picsum.photos/id/30/300/200">
+      <img src="https://picsum.photos/id/40/300/200">
+    </div>
+  </div>
+</body>
+</html>
